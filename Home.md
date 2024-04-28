@@ -12,5 +12,5 @@ The main branch will change only for releases, we must push all tickets or featu
 
 Useful Links
 
-- (Jira Board)[https://drunkhub.atlassian.net/jira/software/projects/DRUN/boards/1]
+- [Jira Board](https://drunkhub.atlassian.net/jira/software/projects/DRUN/boards/1)
 
